@@ -11,4 +11,3 @@ print(name.lower())
 print(name.upper())
 print(name.lower())
 print(last_name.strip())
-
