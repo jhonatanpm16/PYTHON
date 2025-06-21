@@ -3,5 +3,6 @@
 name = input('Ingrese su nombre: ')
 print(type(name))
 
-age = input('Ingrese su edad: ')
+# Le agregamos un casting para que sea entero
+age = int(input('Ingrese su edad: '))
 print(type(age))
