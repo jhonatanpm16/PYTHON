@@ -12,6 +12,7 @@ print('División', a / b)
 print('Parte entera de la división', a // b)
 print('Modulo', a % b)
 
+# estos son shorcuts
 a += 2
 b **= 2
 print(a)
