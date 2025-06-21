@@ -1,0 +1,1 @@
+# numeros impares con la funcion range utilizando iteradores
