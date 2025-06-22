@@ -39,4 +39,8 @@ personas= [
 names_madrid = [persona['name'] for persona in personas if persona['ciudad'] == 'Madrid' and persona['edad'] > 30]
 print('Nombre de personas de Madrid mayores a 30 años:', names_madrid)
 
-list 
+# list comprehensions con un else
+numbers = [1,2,3,4,5,6,7,8,9]
+
+transformed = [x * 2 if x % 2 == 0 else x for x in numbers]
+print('Numeros transformados:',transformed)
