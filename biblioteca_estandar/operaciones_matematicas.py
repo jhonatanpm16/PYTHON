@@ -1,0 +1,7 @@
+print(abs(-5))
+print(pow(2, 3))
+print(round(3.1416, 2))
+print (divmod(10, 3))
+print(sum([1, 2, 3]))
+print(max(5, 2, 9))
+print(min([1, 4, 2]))

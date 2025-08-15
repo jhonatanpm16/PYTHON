@@ -1,0 +1,7 @@
+print(bin(2))
+print(hex(255))
+print(int('21'))
+print(float('3.14'))
+print(str(123))
+print(list('abc'))
+print(tuple([1, 2, 3]))

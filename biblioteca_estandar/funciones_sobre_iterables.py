@@ -1,0 +1,8 @@
+print(all([True, True]))
+print(any([False, True]))
+print(len('Hola'))
+print(enumerate(['a', 'b']))
+print(list(map(str.upper, ['a', 'b'])))
+print(list(filter(lambda x: x > 2, [1, 2, 3, 4])))
+print(sorted([1, 12, 5, 7]))
+print(list(zip([1, 2], ['a', 'b'])))

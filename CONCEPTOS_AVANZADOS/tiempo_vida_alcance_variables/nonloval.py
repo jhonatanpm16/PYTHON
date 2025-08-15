@@ -1,0 +1,9 @@
+def outer_function():
+    x = 'enclosing'
+    def inner_function():
+        nonlocal x
+        x = 'modified'
+        print(f'El valor de inner es: {x}')
+    inner_function()
+    print(f'El valor de outer: {x}')
+outer_function()
