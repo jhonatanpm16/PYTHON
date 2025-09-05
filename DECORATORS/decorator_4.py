@@ -23,7 +23,8 @@ def log_attept(func):
         return result
     return wrapper
 
-
+@log_attept
+@validate_inputs
 def login(username, password):
     #Lógica de inicio de sesión
     if username == 'admin' and password == 'password123':
@@ -40,4 +41,7 @@ if __name__ == '__main__':
     
     print('\n--- Prueba 2: Inicio de sesión fallido---')
     login('user', '123')
+    
+    print('\n--- Prueba 3: Validación fallida (username vacio)---')
+    login('', 'password123')
     

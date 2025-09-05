@@ -1,0 +1,5 @@
+[admin] - Inicio de sesión exitoso.
+[user] - Inicio de sesión fallido.
+[admin] - Inicio de sesión exitoso.
+[user] - Inicio de sesión fallido.
+[] - Inicio de sesión fallido.

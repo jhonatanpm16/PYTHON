@@ -1,0 +1,18 @@
+def log_creation(cls):
+    '''Decorador de clase que registra la creación de un instancia.'''
+    def wrapper(*args, **kwargs):
+        print(f'Creando una instancia de la clase {cls.__name__}...')
+        return cls(*args, **kwargs)
+    return wrapper
+
+@log_creation
+class Employee:
+    def __init__(self, name):
+        self.name = name
+    
+    def __str__(self):
+        return f'Empleado: {self.name}'
+
+# La clase empleado ahora esta decorado
+e = Employee('Juan')
+print(e)
